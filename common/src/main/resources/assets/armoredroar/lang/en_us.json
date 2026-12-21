@@ -1,0 +1,6 @@
+{
+  "key.armoredroar.roar": "Armored Titan Roar",
+  "key.categories.armoredroar": "Armored Titan Roar",
+  "message.armoredroar.not_titan": "You must be in Armored Titan form to roar.",
+  "message.armoredroar.cooldown": "The roar is not ready yet: %s s."
+}

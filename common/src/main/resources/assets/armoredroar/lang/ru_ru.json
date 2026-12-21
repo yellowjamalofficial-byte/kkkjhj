@@ -1,0 +1,6 @@
+{
+  "key.armoredroar.roar": "Крик Бронированного титана",
+  "key.categories.armoredroar": "Крик Бронированного титана",
+  "message.armoredroar.not_titan": "Чтобы кричать, нужно быть в облике Бронированного титана.",
+  "message.armoredroar.cooldown": "Крик ещё не готов: %s с."
+}

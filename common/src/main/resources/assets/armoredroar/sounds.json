@@ -1,0 +1,5 @@
+{
+  "roar_clean": { "sounds": [ { "name": "armoredroar:roar_clean", "stream": false } ] },
+  "roar_harsh": { "sounds": [ { "name": "armoredroar:roar_harsh", "stream": false } ] },
+  "roar_noise": { "sounds": [ { "name": "armoredroar:roar_noise", "stream": false } ] }
+}
